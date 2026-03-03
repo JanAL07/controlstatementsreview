@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Control Statements Review</h1>
+
+<p></p>
+
+<p id="demo"> </p>
+<p id="demo2"> </p>
+<p id="demo3"> </p>
+<p id="demo4"> </p>
+<p id="demo5"> </p>
+<p id="demo6"> </p>
+<p id="demo7"> </p>
+
+<script>
+	let presence = prompt("Are you wearing your school ID? (yes/no)");
+    let x = presence.toLowerCase();
+    let display = "";
+    if (x == "yes") {
+        display = "Welcome to the event!";
+	}
+
+	document.getElementById("demo").innerHTML = display;
+
+	let student = prompt("Are you a student? (yes/no)");
+    let y = student.toLowerCase();
+    let sc = prompt("Are you a senior citizen? (yes/no)");
+    let z = sc.toLowerCase();
+    let show = "You get a regular fare";
+    if (y == "yes" || z == "yes") {
+    	show = "You get a discounted fare!";
+	}
+
+	document.getElementById("demo2").innerHTML = show;
+    
+    var quizScore = Number(prompt("Input your quiz score (0–100)"));
+    let play = "";
+	if (quizScore >= 90 && quizScore <= 100) {
+    	play = "Excellent";
+	} else if (quizScore >= 75 && quizScore <= 89) {
+		play = "Good job";
+	} else if (quizScore >= 60 && quizScore <= 74) {
+		play = "You passed";
+	} else if (quizScore < 60) {
+		play = "You need to review";
+	}
+    	else {
+		play = "Invalid, please retry again";
+	}
+    
+    document.getElementById("demo3").innerHTML = play;
+    
+    let choicef = prompt("Choose (A/B/C)");
+    let choice = choicef.toUpperCase();
+    let details = "";
+    switch(choice) {
+      case "A":
+      	details = "1GB for 1 day";
+        break;
+      case "B":
+       	details = "5GB for 7 days";
+        break;
+      default:
+      	details = "10GB for 30 days";
+	}
+
+	document.getElementById("demo4").innerHTML = details;
+    
+   let namee = prompt("Enter your full name");
+   let name = namee.toLowerCase();
+   var nameLength = name.length;
+   let vowels = 0;
+   for (let i = 0; i < nameLength; i++) {
+   		if(name[i] === 'a' || name[i] === 'e' || name[i] === 'i' || name[i] === 'o' || name[i] 			=== 'u') {
+        	vowels++
+        }
+	}
+
+	document.getElementById("demo5").innerHTML = "Your name contains " + vowels + " vowels.";
+    
+    let ask = prompt("Enter a username");
+   
+
+	document.getElementById("demo5").innerHTML = "Valid username.";
+    
+    
+</script>
+
+
+
+
+
+</body>
+</html>
